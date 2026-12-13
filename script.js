@@ -1,12 +1,22 @@
-const menuBtn = document.getElementById('menuBtn');
-const navLinks = document.getElementById('navLinks');
+const menuBtn = document.getElementById("menuBtn");
+const siteNav = document.getElementById("siteNav");
 
-menuBtn.addEventListener('click', () => {
-  navLinks.classList.toggle('open');
-});
+if (menuBtn && siteNav) {
+  menuBtn.addEventListener("click", () => {
+    const isOpen = siteNav.classList.toggle("is-open");
+    menuBtn.setAttribute("aria-expanded", String(isOpen));
+  });
+}
 
-window.addEventListener('resize', () => {
-  if (window.innerWidth > 768) {
-    navLinks.classList.remove('open');
-  }
-});
+const revealItems = document.querySelectorAll(".reveal");
+
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("is-visible");
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.2 });
+
+revealItems.forEach((item) => io.observe(item));
