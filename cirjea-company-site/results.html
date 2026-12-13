@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rezultate TECH-BRAD | CÎRJEA COMPANY</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <style>
+    :root { --green:#1b5e20; --green2:#2e7d32; --lime:#81c784; --ink:#1f2937; --muted:#5b6570; --line:#dfe5df; --paper:#fff; --bg:#f1f4ef; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Segoe UI",Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; }
+    .page { max-width:1180px; margin:0 auto; background:var(--paper); box-shadow:0 12px 36px rgba(27,94,32,.10); }
+    header { padding:32px 42px; color:#fff; background:linear-gradient(135deg,#17391b,#39733a); border-bottom:5px solid var(--lime); }
+    header p { margin:0 0 8px; text-transform:uppercase; letter-spacing:.08em; font-size:.78rem; opacity:.9; }
+    header h1 { max-width:940px; margin:0 0 12px; font-size:clamp(1.55rem,4vw,2.35rem); line-height:1.25; }
+    .badge { display:inline-block; padding:5px 12px; border:1px solid rgba(255,255,255,.35); border-radius:999px; font-size:.82rem; }
+    nav { position:sticky; top:0; z-index:10; display:flex; flex-wrap:wrap; gap:8px; padding:12px 42px; border-bottom:1px solid var(--line); background:rgba(248,250,247,.96); backdrop-filter:blur(8px); }
+    nav a { padding:7px 10px; color:var(--green); text-decoration:none; font-size:.86rem; font-weight:700; border-radius:6px; }
+    nav a:hover { background:#e8f3e6; }
+    main { padding:38px 42px 48px; }
+    section { margin-bottom:44px; scroll-margin-top:72px; }
+    h2 { margin:0 0 18px; padding-bottom:8px; color:var(--green); border-bottom:2px solid #dcebd8; font-size:1.55rem; }
+    h3 { margin:22px 0 10px; color:var(--green2); font-size:1.16rem; }
+    h4 { margin:18px 0 8px; color:#315331; }
+    p { margin:0 0 14px; }
+    .meta-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+    .meta-grid div { padding:14px; border:1px solid var(--line); border-radius:8px; background:#fafcf8; }
+    .meta-grid strong { display:block; margin-bottom:5px; color:var(--green); font-size:.74rem; text-transform:uppercase; }
+    .table-wrap { overflow-x:auto; margin:16px 0 22px; }
+    table { width:100%; border-collapse:collapse; font-size:.86rem; }
+    th,td { padding:11px 12px; border:1px solid var(--line); text-align:left; vertical-align:top; }
+    th { color:#fff; background:var(--green); }
+    tbody tr:nth-child(even) { background:#f8faf7; }
+    .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+    .stat { padding:16px; border:1px solid var(--line); border-top:3px solid var(--green2); border-radius:8px; text-align:center; background:#fafcf8; }
+    .stat span { display:block; min-height:38px; color:var(--muted); font-size:.78rem; }
+    .stat strong { display:block; margin-top:5px; color:var(--green); font-size:1.08rem; }
+    .charts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .charts.three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .chart-card { min-width:0; padding:16px; border:1px solid var(--line); border-radius:8px; background:#fff; }
+    .chart-card canvas { width:100%!important; height:280px!important; }
+    .chart-card.thin canvas { height:230px!important; }
+    .caption { margin:10px 0 0; color:var(--muted); font-size:.82rem; text-align:center; }
+    .highlight { margin:18px 0; padding:16px 18px; border:1px solid #bdd8b5; border-left:5px solid var(--green2); border-radius:7px; background:#f1f8ee; }
+    .obj-list { list-style:none; padding:0; }
+    .obj-list li { margin:8px 0; padding:10px 14px; border-left:4px solid var(--green2); border-radius:0 6px 6px 0; background:#edf5e9; }
+    footer { padding:20px 42px; color:#dfe7df; background:#263328; text-align:center; font-size:.82rem; }
+    @media(max-width:900px) { .meta-grid,.stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .charts,.charts.three { grid-template-columns:1fr; } }
+    @media(max-width:620px) { header,main,nav,footer { padding-left:18px; padding-right:18px; } .meta-grid,.stats { grid-template-columns:1fr; } nav { gap:4px; } nav a { font-size:.76rem; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <p>Universitatea de Științe Agricole și Medicină Veterinară din Cluj-Napoca • Facultatea de Silvicultură și Cadastru</p>
+      <h1>Rezultatele proiectului TECH-BRAD</h1>
+      <span class="badge">Raport științific și tehnic 2026 • Cod PN-IV-P7.1-CI-2025-0028</span>
+    </header>
+
+    <nav>
+      <a href="#identificare">Date proiect</a>
+      <a href="#obiective">Obiective</a>
+      <a href="#metoda">Metodă</a>
+      <a href="#rezultate">Rezultate</a>
+      <a href="#substraturi">Substraturi</a>
+      <a href="#realizare">Realizare</a>
+      <a href="#indicatori">Indicatori</a>
+      <a href="index.html">Înapoi la pagină</a>
+    </nav>
+
+    <main>
+      <section id="identificare">
+        <h2>Date de identificare</h2>
+        <div class="meta-grid">
+          <div><strong>Cod proiect</strong>PN-IV-P7.1-CI-2025-0028</div>
+          <div><strong>Acronim</strong>TECH-BRAD</div>
+          <div><strong>Contract</strong>nr. 10CI/2026</div>
+          <div><strong>Perioada</strong>03.07.2026 – 31.12.2026</div>
+          <div><strong>Beneficiar</strong>CÎRJEA COMPANY S.R.L.</div>
+          <div><strong>Furnizor CDI</strong>USAMV Cluj-Napoca</div>
+          <div><strong>Responsabil</strong>Conf. dr. Irina Maria Morar</div>
+          <div><strong>Echipă</strong>Irina Maria Morar, Adriana Sestraș, Florin Alexandru Rebrean</div>
+          <div><strong>Activități</strong>Cercetare industrială și dezvoltare experimentală</div>
+        </div>
+      </section>
+
+      <section id="obiective">
+        <h2>Scop și obiective</h2>
+        <p>Proiectul urmărește adaptarea și validarea experimentală a unei tehnologii de stimulare a germinației semințelor de brad și producerea puieților de <em>Abies alba</em> în sistem containerizat, în vederea transferului către beneficiar.</p>
+        <ul class="obj-list">
+          <li><strong>O1</strong> – analizarea materialului semincer și evaluarea capacității de germinare.</li>
+          <li><strong>O2</strong> – identificarea și validarea tratamentului pregerminativ optim.</li>
+          <li><strong>O3</strong> – compararea substraturilor și identificarea variantei cu cele mai bune rezultate.</li>
+          <li><strong>O4</strong> – implementarea tehnologiei recomandate și transferul către beneficiar.</li>
+        </ul>
+      </section>
+
+      <section id="metoda">
+        <h2>Material și metodă</h2>
+        <p><strong>Material biologic:</strong> semințe provenite din plantajul de semințe Poiana Neamțului, cod PS-BR-SB79, administrat de RNP-Romsilva, Ocolul silvic Avrig.</p>
+        <div class="table-wrap">
+          <table>
+            <caption><strong>Caracteristicile unității sursă</strong></caption>
+            <thead><tr><th>Caracteristică</th><th>Valoare</th></tr></thead>
+            <tbody>
+              <tr><td>Județ</td><td>Sibiu</td></tr><tr><td>Altitudine</td><td>615 m</td></tr>
+              <tr><td>Suprafață</td><td>5,0 ha</td></tr><tr><td>An instalare</td><td>1979</td></tr>
+              <tr><td>Număr clone</td><td>30</td></tr><tr><td>Origine</td><td>Autohtonă</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Tratamente pregerminative</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Varianta</th><th>Tratament</th></tr></thead>
+            <tbody>
+              <tr><td>T1 – martor</td><td>Umectare 24 ore în apă la 18°C</td></tr>
+              <tr><td>T2</td><td>Scarificare mecanică cu șmirghel abraziv</td></tr>
+              <tr><td>T3</td><td>Umectare 2 ore în soluție Atonik</td></tr>
+              <tr><td>T4</td><td>Umectare 2 ore în soluție GerminoSeed</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="rezultate">
+        <h2>Rezultate experimentale</h2>
+        <div class="stats">
+          <div class="stat"><span>Germinare scarificare</span><strong>68%</strong></div>
+          <div class="stat"><span>Avantaj față de martor</span><strong>+29 pp</strong></div>
+          <div class="stat"><span>Semințe experimentate</span><strong>800</strong></div>
+          <div class="stat"><span>Puieți evaluați</span><strong>150</strong></div>
+        </div>
+
+        <h3>Caracterizarea conurilor și semințelor</h3>
+        <div class="stats">
+          <div class="stat"><span>Lungime con</span><strong>7,98–13,70 cm</strong></div>
+          <div class="stat"><span>Diametru con</span><strong>3,85–6,20 cm</strong></div>
+          <div class="stat"><span>Lungime sămânță</span><strong>1,78–2,54 cm</strong></div>
+          <div class="stat"><span>Masa sămânță fără aripioară</span><strong>0,38–0,62 g</strong></div>
+        </div>
+        <div class="charts">
+          <div class="chart-card"><canvas id="dimChart"></canvas><p class="caption">Figura 2. Distribuția caracterelor dimensionale.</p></div>
+          <div class="chart-card"><canvas id="seedChart"></canvas><p class="caption">Figura 3. Masa conurilor și semințelor.</p></div>
+        </div>
+
+        <h3>Dinamica germinării</h3>
+        <p>La finalul celor 28 de zile, scarificarea mecanică a obținut cel mai ridicat procent de germinare. GerminoSeed a urmat cu 62%, Atonik cu 55%, iar martorul cu 39%.</p>
+        <div class="charts">
+          <div class="chart-card"><canvas id="germinationChart"></canvas><p class="caption">Figura 4. Dinamica germinării cumulative.</p></div>
+          <div class="chart-card"><canvas id="finalChart"></canvas><p class="caption">Figura 5. Procentul final de germinare.</p></div>
+        </div>
+      </section>
+
+      <section id="substraturi">
+        <h2>Producerea puieților pe substraturi</h2>
+        <p>Pentru cele trei substraturi au fost utilizate semințe scarificate mecanic. Au fost evaluați câte 50 de puieți pentru fiecare variantă.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Caracter</th><th>S1</th><th>S2</th><th>S3</th></tr></thead>
+            <tbody>
+              <tr><td>Diametru colet (mm)</td><td><strong>1,88</strong></td><td>1,06</td><td>1,46</td></tr>
+              <tr><td>Înălțime tulpină (mm)</td><td><strong>38</strong></td><td>29</td><td>34</td></tr>
+              <tr><td>Rădăcină principală (mm)</td><td><strong>72</strong></td><td>63</td><td>67</td></tr>
+              <tr><td>Masa tulpină (mg)</td><td><strong>72</strong></td><td>58</td><td>64</td></tr>
+              <tr><td>Masa rădăcină (mg)</td><td><strong>41</strong></td><td>34</td><td>38</td></tr>
+              <tr><td>Ace/puiet</td><td><strong>8</strong></td><td>5</td><td>6</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="charts three">
+          <div class="chart-card thin"><canvas id="diameterChart"></canvas><p class="caption">Figura 7a. Diametru colet.</p></div>
+          <div class="chart-card thin"><canvas id="heightChart"></canvas><p class="caption">Figura 7b. Înălțime tulpină.</p></div>
+          <div class="chart-card thin"><canvas id="rootChart"></canvas><p class="caption">Figura 7c. Lungime rădăcină.</p></div>
+          <div class="chart-card thin"><canvas id="stemChart"></canvas><p class="caption">Figura 8a. Masa tulpină.</p></div>
+          <div class="chart-card thin"><canvas id="rootMassChart"></canvas><p class="caption">Figura 8b. Masa rădăcină.</p></div>
+          <div class="chart-card thin"><canvas id="needlesChart"></canvas><p class="caption">Figura 8c. Număr de ace.</p></div>
+        </div>
+        <div class="highlight"><strong>Recomandare tehnologică:</strong> substratul S1 – turbă 60%, humus 15%, nisip 15%, perlit 10% – a obținut cele mai bune valori pentru toate caracterele evaluate. Se recomandă utilizarea semințelor scarificate mecanic pe substratul S1.</div>
+      </section>
+
+      <section id="realizare">
+        <h2>Gradul de realizare</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Rezultat prevăzut</th><th>Rezultat obținut</th></tr></thead>
+            <tbody>
+              <tr><td>Caracterizarea materialului semincer</td><td>Conuri și semințe caracterizate morfometric și gravimetric.</td></tr>
+              <tr><td>Tratament optim de germinare</td><td>Scarificare mecanică, 68% germinare.</td></tr>
+              <tr><td>Compararea substraturilor</td><td>Ordinea valorilor medii: S1 &gt; S3 &gt; S2.</td></tr>
+              <tr><td>Recomandare tehnologică</td><td>Scarificare mecanică și substrat S1.</td></tr>
+              <tr><td>Ghid tehnologic</td><td>Documentație operațională elaborată pentru beneficiar.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="indicatori">
+        <h2>Indicatori și concluzii</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Indicator</th><th>Estimare</th><th>Rezultat</th></tr></thead>
+            <tbody>
+              <tr><td>Creșterea ratei de germinare</td><td>Minimum 15–25%</td><td>Creștere de 29 puncte procentuale față de martor.</td></tr>
+              <tr><td>Reducerea pierderilor</td><td>Minimum 20%</td><td>Urmează cuantificarea în producția beneficiarului.</td></tr>
+              <tr><td>Scurtarea ciclului</td><td>Un sezon de vegetație</td><td>Urmează evaluarea prin comparație cu tehnologia precedentă.</td></tr>
+              <tr><td>Capacitate anuală de producție</td><td>Minimum 30%</td><td>Urmează cuantificarea din evidențele beneficiarului.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="highlight">
+          <p><strong>Concluzie principală:</strong> scarificarea mecanică a determinat cel mai ridicat procent de germinare, 68%, comparativ cu 39% la martor.</p>
+          <p>Substratul S1 a avut cele mai bune rezultate pentru toate caracterele puieților. Recomandarea tehnologică este utilizarea semințelor scarificate mecanic și a substratului S1 pentru producerea puieților de brad în sistem containerizat.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>Proiect PN-IV-P7.1-CI-2025-0028 (TECH-BRAD) • Contract nr. 10CI/2026 • USAMV Cluj-Napoca &amp; CÎRJEA COMPANY S.R.L.</footer>
+  </div>
+
+  <script>
+    const chartOptions = { responsive:true, maintainAspectRatio:false, plugins:{ legend:{ position:'bottom' } }, scales:{ y:{ beginAtZero:true } } };
+    new Chart(document.getElementById('dimChart'), { type:'bar', data:{ labels:['Lungime con','Diametru con','Lungime sămânță','Lățime sămânță'], datasets:[{label:'Minim',data:[7.98,3.85,1.78,.78],backgroundColor:'#90caf9'},{label:'Mediană',data:[11.9,4.3,2.1,.83],backgroundColor:'#1e88e5'},{label:'Maxim',data:[13.7,6.2,2.54,.87],backgroundColor:'#0d47a1'}]}, options:chartOptions });
+    new Chart(document.getElementById('seedChart'), { type:'bar', data:{ labels:['Conuri','Sămânță cu aripioară','Sămânță fără aripioară'], datasets:[{label:'Minim',data:[30.46,.47,.38],backgroundColor:'#a5d6a7'},{label:'Mediană',data:[44.4,.54,.48],backgroundColor:'#2e7d32'},{label:'Maxim',data:[46.43,.67,.62],backgroundColor:'#1b5e20'}]}, options:chartOptions });
+    new Chart(document.getElementById('germinationChart'), { type:'line', data:{ labels:['Ziua 0','Ziua 4','Ziua 10','Ziua 14','Ziua 21','Ziua 28'], datasets:[{label:'Martor',data:[0,4,7,17,28,39],borderColor:'#c62828',backgroundColor:'#c62828',tension:.1},{label:'Scarificare',data:[0,14,16,28,44,68],borderColor:'#2e7d32',backgroundColor:'#2e7d32',tension:.1},{label:'Atonik',data:[0,6,14,19,28,55],borderColor:'#6a1b9a',backgroundColor:'#6a1b9a',tension:.1},{label:'GerminoSeed',data:[0,12,18,24,47,62],borderColor:'#0288d1',backgroundColor:'#0288d1',tension:.1}]}, options:{responsive:true,maintainAspectRatio:false,scales:{y:{beginAtZero:true,max:80}},plugins:{legend:{position:'bottom'}}} });
+    new Chart(document.getElementById('finalChart'), { type:'bar', data:{ labels:['Martor','Scarificare','Atonik','GerminoSeed'], datasets:[{data:[39,68,55,62],backgroundColor:['#c62828','#2e7d32','#6a1b9a','#0288d1']}]}, options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,max:80}}} });
+
+    function barChart(id,title,label,data) { new Chart(document.getElementById(id), { type:'bar', data:{labels:['S1','S2','S3'],datasets:[{label,label,data,backgroundColor:['#4b7a2c','#98c973','#c1e1a6']}]}, options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},title:{display:true,text:title}},scales:{y:{beginAtZero:true}}} }); }
+    barChart('diameterChart','Diametru colet (mm)','mm',[1.88,1.06,1.46]);
+    barChart('heightChart','Înălțime tulpină (mm)','mm',[38,29,34]);
+    barChart('rootChart','Lungime rădăcină (mm)','mm',[72,63,67]);
+    barChart('stemChart','Masă proaspătă tulpină (mg)','mg',[72,58,64]);
+    barChart('rootMassChart','Masă proaspătă rădăcină (mg)','mg',[41,34,38]);
+    barChart('needlesChart','Număr ace/puiet','ace',[8,5,6]);
+  </script>
+</body>
+</html>
