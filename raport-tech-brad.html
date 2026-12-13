@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raport științific TECH-BRAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#1b5e20;--green2:#347a38;--paper:#fffdf7;--bg:#f4efe6;--ink:#1f2321;--muted:#5a635d;--line:rgba(31,35,33,.12);--accent:#5b7f2f}
+    *{box-sizing:border-box} body{margin:0;font-family:"Manrope","Segoe UI",sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 10%,#f8f3eb 0%,transparent 45%),radial-gradient(circle at 90% 0%,#e8f0db 0%,transparent 35%),var(--bg);line-height:1.65}
+    .page{max-width:1180px;margin:auto;background:var(--paper);border:1px solid var(--line);box-shadow:0 18px 40px rgba(44,56,37,.10)}
+    header{padding:34px 42px;color:#fff;background:linear-gradient(135deg,#17391b,#39733a);border-bottom:5px solid #81c784}
+    header p{margin:0 0 8px;text-transform:uppercase;letter-spacing:.07em;font-size:.78rem} header h1{max-width:900px;margin:0 0 12px;font-size:clamp(1.5rem,4vw,2.3rem);line-height:1.25}
+    .badge{display:inline-block;padding:5px 12px;border:1px solid rgba(255,255,255,.35);border-radius:999px;font-size:.82rem}
+    nav{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:6px;padding:12px 42px;border-bottom:1px solid var(--line);background:rgba(248,250,247,.97)}
+    nav a{padding:7px 9px;color:var(--green);text-decoration:none;font-family:"Space Grotesk","Manrope",sans-serif;font-size:.84rem;font-weight:700;border-radius:6px} nav a:hover{background:#e8f3e6}
+    main{padding:38px 42px 48px} section{margin-bottom:42px;scroll-margin-top:70px} h1,h2,h3,h4{font-family:"Space Grotesk","Manrope",sans-serif} h2{margin:0 0 18px;padding-bottom:8px;color:var(--green);border-bottom:2px solid #dcebd8;font-size:1.48rem}
+    h3{margin:22px 0 10px;color:var(--green2);font-size:1.14rem} h4{margin:16px 0 8px;color:#315331} p{margin:0 0 14px;text-align:justify}
+    .meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.meta div{padding:14px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px;background:#fff}.meta strong{display:block;margin-bottom:5px;color:var(--green);font-size:.74rem;text-transform:uppercase}
+    .list{list-style:none;padding:0}.list li{margin:8px 0;padding:10px 14px;border-left:4px solid var(--green2);border-radius:0 6px 6px 0;background:#edf5e9}
+    .table-wrap{overflow-x:auto;margin:16px 0 22px} table{width:100%;border-collapse:collapse;font-size:.86rem} th,td{padding:10px 12px;border:1px solid var(--line);text-align:left;vertical-align:top} th{color:#fff;background:var(--green)} tbody tr:nth-child(even){background:#f8faf7}
+    .figure{margin:22px 0;border:1px solid var(--line);border-radius:8px;padding:14px;text-align:center;background:#fff;box-shadow:0 8px 20px rgba(44,56,37,.05)}.figure img{display:block;max-width:100%;max-height:520px;margin:auto;object-fit:contain}.figure p{margin:10px 0 0;text-align:center;color:var(--muted);font-size:.86rem;font-style:italic}
+    .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.two .figure img{height:310px}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.three .figure img{height:260px}
+    .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.stat{padding:16px;border:1px solid var(--line);border-top:3px solid var(--green2);border-radius:8px;text-align:center;background:#fafcf8}.stat span{display:block;color:var(--muted);font-size:.78rem}.stat strong{display:block;margin-top:5px;color:var(--green);font-size:1.1rem}
+    .highlight{margin:18px 0;padding:16px 18px;border:1px solid rgba(91,127,47,.22);border-left:5px solid var(--accent);border-radius:7px;background:#edf4e4}
+    footer{padding:20px 42px;color:#dfe7df;background:#263328;text-align:center;font-size:.82rem}
+    @media(max-width:900px){.meta,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.three{grid-template-columns:1fr}.two .figure img,.three .figure img{height:auto}}
+    @media(max-width:620px){header,main,nav,footer{padding-left:18px;padding-right:18px}.meta,.stats{grid-template-columns:1fr}nav{gap:3px}nav a{font-size:.75rem}}
+  </style>
+</head>
+<body>
+<div class="page">
+<header>
+  <p>Universitatea de Științe Agricole și Medicină Veterinară din Cluj-Napoca • Facultatea de Silvicultură și Cadastru</p>
+  <h1>RAPORT ȘTIINȚIFIC ȘI TEHNIC 2026</h1>
+  <span class="badge">TECH-BRAD • PN-IV-P7.1-CI-2025-0028 • 10CI/2026</span>
+</header>
+<nav>
+  <a href="#identificare">Date proiect</a><a href="#obiective">Scop și obiective</a><a href="#metoda">Material și metodă</a><a href="#rezultate">Rezultate</a><a href="#substraturi">Substraturi</a><a href="#realizare">Realizare</a><a href="#indicatori">Indicatori</a><a href="#concluzii">Concluzii</a><a href="index.html">Înapoi</a>
+</nav>
+<main>
+<section id="identificare">
+  <h2>DATE DE IDENTIFICARE A PROIECTULUI</h2>
+  <div class="meta">
+    <div><strong>Titlul proiectului</strong>Implementarea unei tehnologii privind stimularea capacității de germinare a semințelor și producerea puieților de brad (A. alba) în sistem containerizat</div>
+    <div><strong>Acronim / cod</strong>TECH-BRAD • PN-IV-P7.1-CI-2025-0028</div>
+    <div><strong>Contract de finanțare</strong>nr. 10CI/2026</div>
+    <div><strong>Perioada de raportare</strong>03.07.2026–31.12.2026</div>
+    <div><strong>Beneficiar</strong>CÎRJEA COMPANY S.R.L.</div>
+    <div><strong>Furnizor de servicii CDI</strong>Universitatea de Științe Agricole și Medicină Veterinară din Cluj-Napoca</div>
+    <div><strong>Responsabil de proiect</strong>Conf. dr. Irina Maria Morar</div>
+    <div><strong>Echipa de implementare</strong>Conf. dr. Irina Maria Morar, Prof. dr. Adriana Sestraș și Șef lucr. dr. Florin Alexandru Rebrean</div>
+    <div><strong>Tipul activităților</strong>Cercetare industrială și dezvoltare experimentală</div>
+  </div>
+</section>
+
+<section id="obiective">
+  <h2>1. Descrierea științifică și tehnică a activităților</h2>
+  <p>Schimbările climatice influențează creșterea arborilor, productivitatea pădurilor și distribuția speciilor forestiere, accentuând presiunile asupra ecosistemelor (Paulino și colab., 2024; Dudney și colab., 2025; Bledý și colab., 2026). În acest context, gestionarea durabilă a pădurilor presupune conservarea diversității genetice și utilizarea unor resurse forestiere de reproducere adaptate condițiilor de mediu (Malliarou și colab., 2026; Mihai și colab., 2026). Îmbunătățirea germinării semințelor și a tehnologiilor de producere a puieților forestieri reprezintă, astfel, o direcție de cercetare cu aplicabilitate practică directă în regenerarea pădurilor și refacerea ecosistemelor degradate.</p>
+  <h3>1.1. Scopul și obiectivele proiectului</h3>
+  <p>Bradul (<em>Abies alba</em> Mill.) prezintă frecvent o capacitate de germinare redusă, influențată de calitatea și proveniența semințelor, condițiile de păstrare și particularitățile biologice ale speciei (Todea Morar și colab., 2020). Printre factorii care pot inhiba germinarea se numără și compușii prezenți în tegumentul semințelor (Morar și colab., 2023). Aceste particularități justifică testarea comparativă a tratamentelor pregerminative și optimizarea condițiilor de cultură pentru obținerea unor puieți de calitate.</p>
+  <p>În acest scop, serviciul CDI furnizat de USAMV Cluj-Napoca a urmărit adaptarea și evaluarea experimentală a unei tehnologii de stimulare a germinării semințelor și de producere a puieților de brad în sistem containerizat, în vederea transferului și aplicării acesteia în activitatea beneficiarului.</p>
+  <ul class="list">
+    <li><strong>O1</strong> – analiza materialului de reproducere în vederea testării capacității de germinare;</li>
+    <li><strong>O2</strong> – identificarea, validarea experimentală și recomandarea celor mai eficiente metode de stimulare a capacității de germinare a semințelor de brad;</li>
+    <li><strong>O3</strong> – testarea comparativă a tehnologiilor de producere a puieților de brad în sistem containerizat pe diferite substraturi și identificarea variantelor care asigură cele mai bune rezultate;</li>
+    <li><strong>O4</strong> – implementarea celor mai bune metode de producere a puieților de brad în sistem containerizat și transferul noilor tehnologii către beneficiar.</li>
+  </ul>
+</section>
+
+<section id="metoda">
+  <h2>1.2. Material și metodă</h2>
+  <p><strong>Materialul biologic.</strong> Semințele de brad (<em>Abies alba</em> Mill.) utilizate în experiment provin din plantajul de semințe Poiana Neamțului (cod PS-BR-SB79), instalat în 1979, cu o suprafață de 5,0 ha și 30 de clone din arbori plus selecționați în regiunile de proveniență B120 și B220, administrat de RNP-Romsilva, Ocolul silvic Avrig (UP IV Sebeș, u.a. 306P), înscris în Catalogul național al materialelor de bază (Pârnuță și colab., 2013).</p>
+  <p>Conurile colectate au fost păstrate timp de câteva zile la temperatura constantă de 20 °C, în laboratorul ICHAT din cadrul USAMV Cluj-Napoca, în vederea extragerii semințelor și efectuării determinărilor morfometrice. Semințele au fost păstrate în condiții de laborator în cadrul ICHAT USAMV Cluj-Napoca până la semănare. Calitatea materialului semincer a fost evaluată în activitatea A1.1 (livrabil L1).</p>
+  <div class="table-wrap"><table><caption><strong>Tabelul 1. Datele de identificare ale plantajului de semințe Poiana Neamțului</strong></caption><thead><tr><th>Caracteristică</th><th>Date de identificare</th></tr></thead><tbody>
+    <tr><td>Denumirea unității sursă</td><td>Poiana Neamțului</td></tr><tr><td>Codul unității sursă</td><td>PS-BR-SB79</td></tr><tr><td>Județul</td><td>Sibiu</td></tr><tr><td>Tipul materialului de bază</td><td>Plantaj de semințe (livadă seminceră)</td></tr><tr><td>Deținător / structură silvică</td><td>RNP-Romsilva, OS Avrig (Direcția Silvică Sibiu)</td></tr><tr><td>Localizare amenajistică</td><td>UP IV Sebeș, u.a. 306P</td></tr><tr><td>Coordonate geografice</td><td>45°39′ N; 24°26′ E</td></tr><tr><td>Altitudine</td><td>615 m</td></tr><tr><td>Suprafață</td><td>5,0 ha</td></tr><tr><td>Origine</td><td>Autohtonă</td></tr><tr><td>Anul instalării</td><td>1979</td></tr><tr><td>Număr de clone</td><td>30</td></tr><tr><td>Tipul proprietății</td><td>Publică a statului</td></tr>
+  </tbody></table></div>
+  <p>Caracterizarea materialului biologic a inclus determinarea lungimii și diametrului conurilor (cm), a masei acestora (g) și a numărului de semințe pe con. Pentru semințe au fost determinate lungimea și lățimea (cm), precum și masa cu și fără aripioară (g). Lungimea semințelor a fost măsurată incluzând aripioara. Determinarea masei s-a realizat cu o balanță de precizie, iar dimensiunile au fost măsurate prin analiza imaginilor cu programul Digimizer Image Analysis Software.</p>
+  <div class="figure"><img src="images/tech-brad/page-02-image-02.jpeg" alt="Figura 1: conuri și semințe de Abies alba"><p><strong>Figura 1.</strong> Conuri și semințe de <em>Abies alba</em> Mill. utilizate în experiment</p></div>
+  <h3>Tratamente de stimulare a germinației (A1.1)</h3>
+  <ul class="list"><li><strong>T1 – martor</strong> – umectare 24 de ore în apă la 18 °C;</li><li><strong>T2</strong> – scarificare mecanică cu șmirghel abraziv până la deteriorarea vizibilă a tegumentului;</li><li><strong>T3</strong> – umectarea semințelor timp de 2 ore în soluție cu biostimulatorul Atonik;</li><li><strong>T4</strong> – umectarea semințelor timp de 2 ore în soluție cu biostimulatorul GerminoSeed.</li></ul>
+  <h3>Semănarea pentru testul de germinație (A1.2)</h3>
+  <p>Au fost utilizate patru repetiții a câte 50 de semințe pentru fiecare tratament (T1–T4), însumând 200 de semințe pe tratament și 800 de semințe în întregul experiment. Semințele au fost semănate în sera ICHAT, USAMV Cluj-Napoca, într-un substrat alcătuit din turbă (60%), humus (15%), nisip (15%) și perlit (10%). Semințele au fost udate la fiecare două zile și menținute la temperatura de 20 °C.</p>
+  <h3>Monitorizarea răsăririi (A2)</h3>
+  <p>Germinarea semințelor a fost monitorizată timp de 28 de zile, prin înregistrarea numărului cumulat de semințe germinate în zilele 4, 10, 14, 21 și 28. Pentru fiecare repetiție a fost calculat procentul de germinare și rezultatele au fost sintetizate ca medii ale celor patru repetiții pentru fiecare tratament.</p>
+</section>
+
+<section id="rezultate">
+  <h2>1.3. Rezultate</h2>
+  <h3>Act. 1.1 și Act. 1.2 – Pregătirea semințelor și semănarea</h3>
+  <p>Experimentul de germinare a inclus patru tratamente pregerminative, aplicate unui număr de 200 de semințe pentru fiecare tratament, repartizate în patru repetiții a câte 50 de semințe. Lungimea conurilor a fost cuprinsă între 7,98 și 13,70 cm, iar diametrul între 3,85 și 6,20 cm. Lungimea semințelor cu aripioară a fost între 1,78 și 2,54 cm, iar lățimea între 0,78 și 0,87 cm.</p>
+  <div class="stats"><div class="stat"><span>Număr semințe/con</span><strong>112–268</strong></div><div class="stat"><span>Mediana semințe/con</span><strong>162</strong></div><div class="stat"><span>Masa conurilor</span><strong>30,46–46,43 g</strong></div><div class="stat"><span>Mediana masei conurilor</span><strong>44,40 g</strong></div></div>
+  <div class="two">
+    <div class="figure"><img src="images/tech-brad/page-04-image-02.jpeg" alt="Figura 2 boxplot conuri și semințe"><p><strong>Figura 2.</strong> Diagrama boxplot a caracterelor conurilor și semințelor de <em>Abies alba</em>.</p></div>
+    <div class="figure"><img src="images/tech-brad/page-04-image-03.jpeg" alt="Figura 3 boxplot semințe și mase"><p><strong>Figura 3.</strong> Diagrame boxplot pentru numărul de semințe pe con, masa conurilor și masa semințelor cu și fără aripioară.</p></div>
+  </div>
+  <p>Numărul de semințe pe con a variat între 112 și 268, cu o mediană de 162. Masa conurilor s-a situat între 30,46 și 46,43 g, cu o mediană de 44,40 g. Masa semințelor cu aripioară a variat între 0,47 și 0,67 g, cu o mediană de 0,54 g, iar masa celor fără aripioară s-a situat între 0,38 și 0,62 g, cu o mediană de 0,48 g.</p>
+
+  <h3>Act. 1.3 – Monitorizarea răsăririi puieților pentru fiecare tratament</h3>
+  <p>La finalul celor 28 de zile, scarificarea mecanică (T2) a înregistrat cel mai ridicat procent de germinare (68%), urmată de GerminoSeed (62%), Atonik (55%) și martorul (39%). Comparativ cu martorul, scarificarea mecanică a determinat un avantaj de 29 de puncte procentuale.</p>
+  <p>La prima evaluare, în ziua 4, scarificarea mecanică a înregistrat 14%, urmată de GerminoSeed (12%), Atonik (6%) și martor (4%). În ziua 21, GerminoSeed a prezentat 47%, comparativ cu 44% la scarificare. Până în ziua 28, varianta scarificată a atins cel mai mare procent final.</p>
+  <div class="two">
+    <div class="figure"><img src="images/tech-brad/page-04-image-04.png" alt="Figura 4 dinamica germinarii"><p><strong>Figura 4.</strong> Dinamica germinării cumulative a semințelor de <em>Abies alba</em> în funcție de tratamentul pregerminativ.</p></div>
+    <div class="figure"><img src="images/tech-brad/page-05-image-02.png" alt="Figura 5 procent germinare"><p><strong>Figura 5.</strong> Capacitatea de germinare a semințelor în funcție de tratament; literele indică diferențe semnificative Duncan (<em>p</em> &lt; 0,05).</p></div>
+  </div>
+</section>
+
+<section id="substraturi">
+  <h2>Act. 1.4 – Producerea puieților în sistem containerizat pe diferite substraturi</h2>
+  <p>Pentru toate cele trei substraturi au fost utilizate semințe scarificate mecanic (T2). Au fost evaluați câte 50 de puieți pe substrat, în total 150 de exemplare. Compararea valorilor medii a evidențiat ordinea <strong>S1 &gt; S3 &gt; S2</strong> pentru toate caracterele analizate.</p>
+  <div class="table-wrap"><table><caption><strong>Tabelul 2. Valorile medii ale caracterelor puieților de <em>Abies alba</em> pe cele trei substraturi</strong></caption><thead><tr><th>Caracter analizat</th><th>S1</th><th>S2</th><th>S3</th></tr></thead><tbody>
+    <tr><td>Diametrul la colet (mm)</td><td><strong>1,88</strong></td><td>1,06</td><td>1,46</td></tr><tr><td>Înălțimea tulpinii (mm)</td><td><strong>38</strong></td><td>29</td><td>34</td></tr><tr><td>Lungimea rădăcinii principale (mm)</td><td><strong>72</strong></td><td>63</td><td>67</td></tr><tr><td>Masa proaspătă a tulpinii (mg)</td><td><strong>72</strong></td><td>58</td><td>64</td></tr><tr><td>Masa proaspătă a rădăcinii (mg)</td><td><strong>41</strong></td><td>34</td><td>38</td></tr><tr><td>Numărul de ace/puiet</td><td><strong>8</strong></td><td>5</td><td>6</td></tr>
+  </tbody></table></div>
+  <div class="figure"><img src="images/tech-brad/page-06-image-02.jpeg" alt="Figura 6 puieti containerizati"><p><strong>Figura 6.</strong> Puieți de <em>Abies alba</em> Mill. produși în sistem containerizat.</p></div>
+  <p>Substratul S1 a înregistrat cele mai mari valori medii: diametru la colet 1,88 mm, înălțime 38 mm și lungime a rădăcinii 72 mm. Substratul S3 a prezentat valori intermediare, iar S2 cele mai reduse.</p>
+  <div class="three">
+    <div class="figure"><img src="images/tech-brad/page-06-image-03.png" alt="Figura 7 caracteristici dimensionale"><p><strong>Figura 7.</strong> Caracteristici dimensionale ale puieților pe substraturi.</p></div>
+    <div class="figure"><img src="images/tech-brad/page-07-image-02.png" alt="Figura 8 masa si ace"><p><strong>Figura 8.</strong> Masa proaspătă și numărul de ace pe substraturi.</p></div>
+  </div>
+  <p>Substratul S1 a înregistrat cele mai mari valori ale masei proaspete a tulpinii (72 mg) și rădăcinii (41 mg), precum și ale numărului de ace (8 ace/puiet). Pe S3 valorile au fost intermediare (64 mg, 38 mg și 6 ace), iar pe S2 cele mai reduse (58 mg, 34 mg și 5 ace).</p>
+  <div class="highlight"><strong>Recomandarea tehnologică:</strong> utilizarea substratului S1 – turbă 60%, humus 15%, nisip 15% și perlit 10% – și a semințelor scarificate mecanic pentru producerea puieților de brad în sistem containerizat.</div>
+</section>
+
+<section id="realizare">
+  <h2>2. Gradul de realizare a rezultatelor estimate în ofertă</h2>
+  <p>Conform Planului de realizare al proiectului 10CI/2026 s-au realizat toate activitățile prevăzute pentru perioada 03.07.2026–31.12.2026, gradul de realizare al etapei fiind conform livrabilelor.</p>
+  <div class="table-wrap"><table><caption><strong>Tabelul 3. Gradul de realizare a rezultatelor estimate în ofertă</strong></caption><thead><tr><th>Rezultat prevăzut</th><th>Rezultat obținut</th></tr></thead><tbody>
+    <tr><td>Caracterizarea materialului semincer</td><td>Evaluarea principalelor caractere morfometrice și de masă ale conurilor și semințelor.</td></tr><tr><td>Identificarea tratamentului optim de stimulare a germinării</td><td>Scarificarea mecanică, cu 68% germinare.</td></tr><tr><td>Compararea substraturilor de cultură</td><td>Evaluarea caracterelor puieților; ordinea mediei a fost S1 &gt; S3 &gt; S2.</td></tr><tr><td>Stabilirea recomandării tehnologice</td><td>Semințe scarificate mecanic și substrat S1: turbă 60%, humus 15%, nisip 15% și perlit 10%.</td></tr><tr><td>Elaborarea documentației pentru aplicarea tehnologiei</td><td>Ghid tehnologic operațional elaborat, cu proceduri și fișe de monitorizare.</td></tr>
+  </tbody></table></div>
+  <div class="table-wrap"><table><caption><strong>Tabelul 4. Livrabilele proiectului</strong></caption><thead><tr><th>Nr.</th><th>Livrabil prevăzut</th><th>Activitate</th><th>Mod de prezentare</th></tr></thead><tbody>
+    <tr><td>1</td><td>Raport privind calitatea materialului semincer</td><td>A1.1–A1.2</td><td>Inclus în raportul științific, în secțiunea caracterizarea conurilor și semințelor.</td></tr><tr><td>2</td><td>Raport privind tratamentul optim de germinare la <em>A. alba</em></td><td>A2</td><td>Inclus în compararea tratamentelor pregerminative.</td></tr><tr><td>3</td><td>Raport privind metoda de producere a puieților pe substraturi</td><td>A3</td><td>Inclus în secțiunea dezvoltării puieților și recomandării substratului.</td></tr><tr><td>4</td><td>Raport privind implementarea metodei și transferul tehnologiei</td><td>A4</td><td>Documentația tehnologică a fost elaborată; predarea și asistența tehnică sunt planificate.</td></tr><tr><td>5</td><td>Ghid tehnologic operațional pentru producerea puieților în sistem containerizat</td><td>A4</td><td>Elaborat ca document distinct destinat beneficiarului.</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="indicatori">
+  <h2>3. Indicatori de stare și de progres</h2>
+  <div class="table-wrap"><table><caption><strong>Tabelul 5. Indicatorii estimați și valorile realizate</strong></caption><thead><tr><th>Indicator</th><th>Valoare estimată în cerere</th><th>Rezultat documentat</th></tr></thead><tbody>
+    <tr><td>Creșterea ratei de germinare</td><td>Minimum 15–25%</td><td>68% la scarificare, față de 39% la martor: creștere de 29 de puncte procentuale.</td></tr><tr><td>Reducerea pierderilor de material săditor</td><td>Minimum 20%</td><td>De cuantificat pe baza evidențelor de supraviețuire și pierderilor înregistrate în producție.</td></tr><tr><td>Scurtarea ciclului de producție</td><td>Aproximativ un sezon de vegetație</td><td>De evaluat prin compararea timpului necesar pentru obținerea puieților cu caracteristici similare.</td></tr><tr><td>Creșterea capacității anuale de producție</td><td>Minimum 30%</td><td>De cuantificat pe baza producției anuale efective a beneficiarului.</td></tr>
+  </tbody></table></div>
+  <p>Îmbunătățirea germinării a fost cuantificată prin comparație cu varianta martor. Efectele aplicării tehnologiei asupra pierderilor, duratei ciclului și capacității anuale de producție vor fi evaluate pe baza evidențelor beneficiarului. Indicatorii economici vor fi prezentați în Raportul de impact, la finalizarea proiectului și la 12 luni după încheierea acestuia.</p>
+</section>
+
+<section id="concluzii">
+  <h2>4. Valorificarea rezultatelor cecului de inovare</h2>
+  <p>Rezultatele proiectului constituie baza unui pachet tehnologic aplicativ destinat CÎRJEA COMPANY S.R.L., pentru stimularea germinării semințelor de brad (<em>Abies alba</em> Mill.) și producerea puieților în sistem containerizat. Recomandarea include scarificarea mecanică a semințelor și utilizarea substratului S1, alcătuit din turbă (60%), humus (15%), nisip (15%) și perlit (10%).</p>
+  <p>Rezultatele au fost integrate în ghidul tehnologic operațional, care descrie pregătirea semințelor, prepararea substratului, semănarea, întreținerea și evaluarea puieților. Documentația oferă beneficiarului suport practic pentru aplicarea metodei și înregistrarea parametrilor de cultură.</p>
+  <h2>5. Concluzii</h2>
+  <div class="highlight">
+    <p>Activitățile experimentale au permis caracterizarea conurilor și semințelor, compararea a patru tratamente pregerminative și evaluarea dezvoltării puieților pe trei substraturi. Scarificarea mecanică a înregistrat 68% germinare, comparativ cu 39% la martor, diferență de 29 de puncte procentuale.</p>
+    <p>Substratul S1 a prezentat cele mai mari valori medii pentru toate caracterele analizate. Ordinea valorilor medii a fost S1 &gt; S3 &gt; S2. Rezultatele susțin utilizarea semințelor scarificate mecanic și a substratului S1 pentru condițiile testate.</p>
+  </div>
+</section>
+</main>
+<footer>Proiect PN-IV-P7.1-CI-2025-0028 (TECH-BRAD) • Contract nr. 10CI/2026 • USAMV Cluj-Napoca &amp; CÎRJEA COMPANY S.R.L.</footer>
+</div>
+</body>
+</html>
